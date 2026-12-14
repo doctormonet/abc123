@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>산지별 커피 · ONDO COFFEE</title>
+  <meta name="description" content="에티오피아, 케냐, 콜롬비아, 브라질, 과테말라, 인도네시아, 자메이카 – 지역별 커피의 특징.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a href="index.html" class="logo">ONDO<span>.</span>COFFEE</a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">커피 이야기</a></li>
+      <li><a href="roasting.html">원두 로스팅</a></li>
+      <li><a href="origins.html" class="active">산지별 커피</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero short">
+  <img src="images/brazil.jpg" alt="산으로 둘러싸인 푸른 계곡">
+  <div class="container hero-content">
+    <span class="eyebrow">Origins</span>
+    <h1>땅이 다르면 맛도 다르다</h1>
+    <p>커피는 적도를 따라 남·북회귀선 사이 ‘커피 벨트’에서 자랍니다. 고도와 토양, 기후, 가공 방식이 산지마다 다른 개성을 만듭니다.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--accent)">Coffee Belt</span>
+      <h2>지역별 커피 종류</h2>
+      <p>대륙별로 골라 보세요. 맛 그래프는 각 산지 커피의 일반적인 경향이며, 농장·가공·로스팅에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="지역 필터">
+      <button class="on" data-filter="all">전체</button>
+      <button data-filter="africa">아프리카</button>
+      <button data-filter="latam">중남미</button>
+      <button data-filter="asia">아시아 · 태평양</button>
+    </div>
+
+    <div class="grid grid-3">
+      <!-- 에티오피아 -->
+      <article class="card origin-card" data-region="africa">
+        <img src="images/ethiopia.jpg" alt="구름 아래 펼쳐진 산맥 항공 사진">
+        <div class="card-body">
+          <h3>에티오피아</h3>
+          <span class="sub">예가체프 · 시다모 · 구지</span>
+          <p>커피의 발상지. 수천 종의 토착 품종이 자라며, 홍차와 꽃을 떠올리게 하는 화사한 향으로 유명합니다.</p>
+          <div class="notes"><span class="chip">자스민</span><span class="chip">베르가못</span><span class="chip">레몬</span><span class="chip">블루베리</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:90%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:40%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>1,500~2,200m</dd><dt>주요 가공</dt><dd>워시드, 내추럴</dd><dt>추천 로스팅</dt><dd>라이트</dd></dl>
+        </div>
+      </article>
+
+      <!-- 케냐 -->
+      <article class="card origin-card" data-region="africa">
+        <img src="images/kenya.jpg" alt="커피나무 잎 위에 놓인 원두">
+        <div class="card-body">
+          <h3>케냐</h3>
+          <span class="sub">AA 등급 · SL28 · SL34</span>
+          <p>원두 크기로 등급을 나누며 AA가 가장 큽니다. 강렬하고 와인 같은 산미와 진한 과일 향이 특징입니다.</p>
+          <div class="notes"><span class="chip">블랙커런트</span><span class="chip">자몽</span><span class="chip">토마토</span><span class="chip">와인</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:95%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:60%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>1,400~2,000m</dd><dt>주요 가공</dt><dd>워시드 (더블 퍼멘테이션)</dd><dt>추천 로스팅</dt><dd>라이트 ~ 미디엄</dd></dl>
+        </div>
+      </article>
+
+      <!-- 콜롬비아 -->
+      <article class="card origin-card" data-region="latam">
+        <img src="images/colombia.jpg" alt="안개 낀 산과 야자수">
+        <div class="card-body">
+          <h3>콜롬비아</h3>
+          <span class="sub">수프리모 · 우일라 · 나리뇨</span>
+          <p>안데스 산맥을 따라 1년에 두 번 수확할 수 있는 곳이 많습니다. 균형 잡힌 맛으로 ‘커피의 기준’이라 불립니다.</p>
+          <div class="notes"><span class="chip">캐러멜</span><span class="chip">사과</span><span class="chip">견과류</span><span class="chip">밀크초콜릿</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:65%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:60%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>1,200~2,000m</dd><dt>주요 가공</dt><dd>워시드</dd><dt>추천 로스팅</dt><dd>미디엄</dd></dl>
+        </div>
+      </article>
+
+      <!-- 브라질 -->
+      <article class="card origin-card" data-region="latam">
+        <img src="images/brazil.jpg" alt="산으로 둘러싸인 푸른 계곡">
+        <div class="card-body">
+          <h3>브라질</h3>
+          <span class="sub">산토스 · 세하도 · 술 지 미나스</span>
+          <p>세계 최대의 커피 생산국. 비교적 낮은 고도의 넓은 농장에서 자라 산미가 적고 고소한 맛이 납니다. 블렌드의 베이스로 많이 쓰입니다.</p>
+          <div class="notes"><span class="chip">땅콩</span><span class="chip">다크초콜릿</span><span class="chip">흑설탕</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:30%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:75%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>800~1,300m</dd><dt>주요 가공</dt><dd>내추럴, 펄프드 내추럴</dd><dt>추천 로스팅</dt><dd>미디엄 다크</dd></dl>
+        </div>
+      </article>
+
+      <!-- 과테말라 -->
+      <article class="card origin-card" data-region="latam">
+        <img src="images/guatemala.jpg" alt="나무에 달린 커피 열매 클로즈업">
+        <div class="card-body">
+          <h3>과테말라</h3>
+          <span class="sub">안티구아 · 우에우에테낭고</span>
+          <p>화산 지대의 미네랄 풍부한 토양에서 자랍니다. 은은한 스모키함과 초콜릿, 향신료 향이 어우러집니다.</p>
+          <div class="notes"><span class="chip">코코아</span><span class="chip">시나몬</span><span class="chip">스모키</span><span class="chip">오렌지</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:60%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:70%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>1,300~2,000m</dd><dt>주요 가공</dt><dd>워시드</dd><dt>추천 로스팅</dt><dd>미디엄 ~ 미디엄 다크</dd></dl>
+        </div>
+      </article>
+
+      <!-- 인도네시아 -->
+      <article class="card origin-card" data-region="asia">
+        <img src="images/indonesia.jpg" alt="마대 자루에 담긴 볶은 원두">
+        <div class="card-body">
+          <h3>인도네시아</h3>
+          <span class="sub">수마트라 만델링 · 자바 · 술라웨시</span>
+          <p>수마트라에서는 덜 마른 생두의 껍질을 벗기는 ‘길링 바사(웻 헐링)’ 방식을 씁니다. 흙내음과 허브 향, 아주 묵직한 바디가 특징입니다.</p>
+          <div class="notes"><span class="chip">흙내음</span><span class="chip">허브</span><span class="chip">다크초콜릿</span><span class="chip">삼나무</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:20%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:95%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>1,100~1,600m</dd><dt>주요 가공</dt><dd>웻 헐링 (길링 바사)</dd><dt>추천 로스팅</dt><dd>미디엄 다크 ~ 다크</dd></dl>
+        </div>
+      </article>
+
+      <!-- 자메이카 -->
+      <article class="card origin-card" data-region="latam">
+        <img src="images/jamaica.jpg" alt="안개 낀 하늘 아래 이어진 언덕과 산">
+        <div class="card-body">
+          <h3>자메이카</h3>
+          <span class="sub">블루마운틴</span>
+          <p>블루마운틴 산맥의 지정된 지역에서만 생산되는 희소한 커피입니다. 쓴맛이 적고 부드러우며 모든 맛이 고르게 어우러집니다.</p>
+          <div class="notes"><span class="chip">부드러움</span><span class="chip">꿀</span><span class="chip">견과류</span><span class="chip">은은한 꽃향</span></div>
+          <div class="meter profile">
+            <div class="meter-row"><span>산미</span><div class="meter-bar"><i style="width:50%"></i></div></div>
+            <div class="meter-row"><span>바디</span><div class="meter-bar"><i style="width:55%"></i></div></div>
+          </div>
+          <dl><dt>재배 고도</dt><dd>900~1,700m</dd><dt>주요 가공</dt><dd>워시드</dd><dt>추천 로스팅</dt><dd>미디엄</dd></dl>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 한눈에 비교 -->
+<section class="block alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--accent)">Quick Guide</span>
+      <h2>나에게 맞는 산지 찾기</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th>이런 맛을 좋아한다면</th><th>추천 산지</th><th>추천 추출</th></tr></thead>
+        <tbody>
+          <tr><th>꽃향기, 상큼한 과일 산미</th><td>에티오피아 예가체프, 케냐 AA</td><td>핸드드립</td></tr>
+          <tr><th>산미와 단맛의 균형</th><td>콜롬비아, 과테말라, 자메이카 블루마운틴</td><td>핸드드립, 아메리카노</td></tr>
+          <tr><th>고소하고 쌉쌀한 맛</th><td>브라질, 인도네시아 수마트라</td><td>에스프레소, 라테</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo">ONDO<span>.</span>COFFEE</a>
+        <p style="margin-top:8px">한 잔의 온도를 지키는 스페셜티 로스터리</p>
+      </div>
+      <div>
+        <h4>영업시간</h4>
+        <p>평일 08:00 – 21:00 · 주말 10:00 – 20:00</p>
+      </div>
+    </div>
+    <div class="credits">
+      사진 출처 <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> —
+      <a href="https://unsplash.com/@erikhathaway" target="_blank" rel="noopener">Erik Hathaway</a>,
+      <a href="https://unsplash.com/@hiking_corgi" target="_blank" rel="noopener">Vlad D</a>,
+      <a href="https://unsplash.com/@0fernanda7" target="_blank" rel="noopener">Fernanda Fierro</a>,
+      <a href="https://unsplash.com/@dhansugui" target="_blank" rel="noopener">Dhan Sugui</a>,
+      <a href="https://unsplash.com/@gtk1x" target="_blank" rel="noopener">Gerson Cifuentes</a>,
+      <a href="https://unsplash.com/@kittinskie" target="_blank" rel="noopener">Tina Guina</a>,
+      <a href="https://unsplash.com/@caioarbulu" target="_blank" rel="noopener">Caio Arbulu</a>
+      <br>산지 카드의 풍경 사진은 분위기 연출용이며 해당 국가에서 촬영된 사진이 아닐 수 있습니다.
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

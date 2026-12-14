@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>원두 로스팅 · ONDO COFFEE</title>
+  <meta name="description" content="생두가 원두가 되기까지 – 로스팅 단계와 배전도별 맛의 차이.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="container nav">
+    <a href="index.html" class="logo">ONDO<span>.</span>COFFEE</a>
+    <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">커피 이야기</a></li>
+      <li><a href="roasting.html" class="active">원두 로스팅</a></li>
+      <li><a href="origins.html">산지별 커피</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero short">
+  <img src="images/roast-cool.jpg" alt="금속 스쿱으로 갓 볶은 원두를 저으며 식히는 모습">
+  <div class="container hero-content">
+    <span class="eyebrow">Roasting</span>
+    <h1>열과 시간이 만드는 맛</h1>
+    <p>풀 냄새가 나던 초록빛 생두는 15분 남짓한 로스팅을 거쳐 수백 가지 향을 품은 갈색 원두로 바뀝니다.</p>
+  </div>
+</section>
+
+<!-- 생두 → 원두 -->
+<section class="block">
+  <div class="container split">
+    <img src="images/green-beans.jpg" alt="테이블 위에 쌓인 초록빛 생두">
+    <div>
+      <span class="eyebrow" style="color:var(--accent)">Green Coffee</span>
+      <h2>모든 것은 생두에서 시작됩니다</h2>
+      <p>가공을 마친 커피 씨앗을 ‘생두(Green Bean)’라고 부릅니다. 단단하고 수분이 10~12% 정도 남아 있으며, 이 상태로는 커피 향이 거의 나지 않습니다.</p>
+      <p>로스팅은 생두 속 당분과 아미노산, 유기산에 열을 가해 화학 반응을 일으키는 과정입니다. 같은 생두라도 어디까지 볶느냐에 따라 산미가 살아 있는 커피가 되기도, 묵직하고 쌉쌀한 커피가 되기도 합니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 로스팅 단계 타임라인 -->
+<section class="block alt">
+  <div class="container split">
+    <div>
+      <div class="section-head" style="margin-bottom:36px">
+        <span class="eyebrow" style="color:var(--accent)">Process</span>
+        <h2>로스터 안에서 일어나는 일</h2>
+        <p>온도는 로스터와 측정 위치마다 조금씩 다르며, 아래 수치는 원두 온도 기준의 일반적인 범위입니다.</p>
+      </div>
+      <ol class="timeline">
+        <li style="--dot:#8fa86a">
+          <span class="temp">~160℃ · 약 4~6분</span>
+          <h3>건조 단계 (Drying)</h3>
+          <p>생두 속 수분이 빠져나가며 초록색이 연한 노란색으로 변하고, 풀과 빵 굽는 냄새가 납니다.</p>
+        </li>
+        <li style="--dot:#c9a04f">
+          <span class="temp">160~195℃</span>
+          <h3>갈변 단계 (마이야르 반응)</h3>
+          <p>당과 아미노산이 반응해 색이 갈색으로 짙어지고, 커피 특유의 고소하고 달콤한 향이 만들어집니다.</p>
+        </li>
+        <li style="--dot:#a0703f">
+          <span class="temp">약 196~205℃</span>
+          <h3>1차 크랙 (First Crack)</h3>
+          <p>원두 속 수증기와 가스가 팽창하며 ‘탁, 탁’ 팝콘 터지는 소리가 납니다. 이때부터 마실 수 있는 커피가 됩니다.</p>
+        </li>
+        <li style="--dot:#6e4426">
+          <span class="temp">1차 크랙 이후 1~4분</span>
+          <h3>디벨롭먼트 (Development)</h3>
+          <p>로스터가 원하는 맛에 맞춰 단맛과 산미의 균형을 조절하는 구간입니다. 몇십 초 차이로 맛이 달라집니다.</p>
+        </li>
+        <li style="--dot:#33200f">
+          <span class="temp">약 224~230℃</span>
+          <h3>2차 크랙 (Second Crack)</h3>
+          <p>더 작고 빠른 ‘타닥’ 소리가 나며 표면에 오일이 배어 나옵니다. 다크 로스트의 영역입니다.</p>
+        </li>
+      </ol>
+    </div>
+    <img src="images/roaster.jpg" alt="로스팅 기계에 생두를 붓는 모습" style="aspect-ratio:3/4">
+  </div>
+</section>
+
+<!-- 인터랙티브: 배전도 -->
+<section class="block">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--accent)">Roast Level</span>
+      <h2>얼마나 볶을까? 배전도별 맛</h2>
+      <p>슬라이더를 움직여 로스팅 정도에 따라 원두 색과 맛이 어떻게 달라지는지 확인해 보세요.</p>
+    </div>
+    <div class="roast-lab">
+      <div class="bean-swatch" id="bean" role="img" aria-label="선택한 배전도의 원두 색"></div>
+      <div>
+        <h3 id="roastName">미디엄 로스트</h3>
+        <div class="roast-meta">
+          <span class="chip" id="roastAlias"></span>
+          <span class="chip" id="roastTemp"></span>
+        </div>
+        <p id="roastDesc" style="color:var(--ink-soft)"></p>
+        <input type="range" id="roastRange" min="0" max="3" step="1" value="1" aria-label="로스팅 정도">
+        <div class="range-labels"><span>라이트</span><span>미디엄</span><span>미디엄 다크</span><span>다크</span></div>
+        <div class="meter">
+          <div class="meter-row"><span>산미</span><div class="meter-bar"><i id="mAcid"></i></div></div>
+          <div class="meter-row"><span>바디</span><div class="meter-bar"><i id="mBody"></i></div></div>
+          <div class="meter-row"><span>쓴맛</span><div class="meter-bar"><i id="mBitter"></i></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="roast-strip" style="margin-top:40px">
+      <div class="roast-level">
+        <div class="swatch" style="background:#b07a45"></div>
+        <div class="info"><h3>라이트</h3><span class="temp">시나몬 · 라이트</span>
+          <p>밝은 산미, 꽃·과일 향. 에티오피아·케냐 원두와 잘 어울립니다.</p></div>
+      </div>
+      <div class="roast-level">
+        <div class="swatch" style="background:#8a5a32"></div>
+        <div class="info"><h3>미디엄</h3><span class="temp">하이 · 시티</span>
+          <p>산미와 단맛의 균형, 캐러멜과 견과류 향. 콜롬비아 원두에 잘 맞습니다.</p></div>
+      </div>
+      <div class="roast-level">
+        <div class="swatch" style="background:#5e3a1f"></div>
+        <div class="info"><h3>미디엄 다크</h3><span class="temp">풀시티</span>
+          <p>초콜릿 같은 단맛과 묵직한 바디. 브라질·과테말라 원두의 에스프레소용.</p></div>
+      </div>
+      <div class="roast-level">
+        <div class="swatch" style="background:#33200f"></div>
+        <div class="info"><h3>다크</h3><span class="temp">프렌치 · 이탈리안</span>
+          <p>스모키하고 쌉쌀한 맛, 오일리한 표면. 수마트라 원두의 묵직함을 강조합니다.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 보관 팁 -->
+<section class="block alt">
+  <div class="container split">
+    <div>
+      <span class="eyebrow" style="color:var(--accent)">After Roasting</span>
+      <h2>볶은 뒤에도 맛은 계속 변합니다</h2>
+      <ul class="tips" style="margin-top:20px">
+        <li><strong>디개싱 기간</strong> — 갓 볶은 원두는 이산화탄소를 많이 머금고 있습니다. 핸드드립은 3~7일, 에스프레소는 7~14일 정도 지나면 맛이 안정됩니다.</li>
+        <li><strong>원두 상태로 보관</strong> — 분쇄하면 향이 빠르게 날아갑니다. 마시기 직전에 갈아 주세요.</li>
+        <li><strong>빛·공기·습기 차단</strong> — 아로마 밸브가 달린 봉투나 밀폐 용기에 담아 서늘한 곳에 둡니다.</li>
+        <li><strong>냉장 보관은 피하기</strong> — 꺼낼 때마다 습기가 맺히고 냉장고 냄새가 뱁니다. 오래 둘 거라면 소분해 냉동하세요.</li>
+        <li><strong>로스팅 후 한 달 안에</strong> — 향이 가장 좋은 시기는 로스팅 후 약 2~4주입니다.</li>
+      </ul>
+    </div>
+    <img src="images/roasted.jpg" alt="가득 쌓인 갈색 원두">
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo">ONDO<span>.</span>COFFEE</a>
+        <p style="margin-top:8px">한 잔의 온도를 지키는 스페셜티 로스터리</p>
+      </div>
+      <div>
+        <h4>영업시간</h4>
+        <p>평일 08:00 – 21:00 · 주말 10:00 – 20:00</p>
+      </div>
+    </div>
+    <div class="credits">
+      사진 출처 <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> —
+      <a href="https://unsplash.com/@timmossholder" target="_blank" rel="noopener">Tim Mossholder</a>,
+      <a href="https://unsplash.com/@kuwiid" target="_blank" rel="noopener">wisnu dwi wibowo</a>,
+      <a href="https://unsplash.com/@yaanapi" target="_blank" rel="noopener">Yanapi Senaud</a>,
+      <a href="https://unsplash.com/@asthetik" target="_blank" rel="noopener">Mike Kenneally</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
